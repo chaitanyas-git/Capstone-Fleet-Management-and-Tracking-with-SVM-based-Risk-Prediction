@@ -48,3 +48,8 @@ config/*.secret
 
 # Other
 __pycache__/
+fleet-data
+fleet-data.db
+instance/fleet-data.db
+fleet-data.db
+instance/fleet-data.db
