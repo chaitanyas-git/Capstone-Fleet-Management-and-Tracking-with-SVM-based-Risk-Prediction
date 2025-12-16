@@ -1,0 +1,52 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data / models / outputs (do NOT commit large datasets or model binaries)
+data/
+datasets/
+raw_data/
+processed_data/
+models/
+checkpoints/
+outputs/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Local DB / instance (do not commit local DB files)
+fleet-data
+fleet-data.db
+instance/
+
+# logs/images
+logs/
+*.log
+*.png
+*.jpg
+
+# secrets / local-only config
+secrets.local
+secrets.h
+config/*.secret
+
+# text files you asked to exclude
+*.txt
+
